@@ -4,9 +4,8 @@ Zeyond Games'in kurumsal sitesi: **https://zeyondgames.com**
 
 Sade HTML, CSS ve biraz JavaScript ile yazılmış statik bir site. Dosyayı
 değiştirip `main` dalına gönderdiğinizde GitHub Pages siteyi bir iki dakika
-içinde kendiliğinden günceller (Actions sekmesindeki **Deploy site**
-iş akışı). Devlog sayfalarını Jekyll üretir; bilgisayarınıza bir şey
-kurmanız gerekmez.
+içinde kendiliğinden günceller. Devlog sayfalarını GitHub'ın yerleşik
+Jekyll'ı üretir; bilgisayarınıza bir şey kurmanız gerekmez.
 
 ## Dosyalar
 
@@ -18,7 +17,7 @@ kurmanız gerekmez.
 | `404.html` | Olmayan bir adrese girilince açılan sayfa |
 | `img/` | Logo, ikonlar, paylaşım görseli (`og.jpg`), ekip fotoğrafları |
 | `CNAME` | Alan adı (`zeyondgames.com`). **Silmeyin**, yoksa domain bağlantısı kopar |
-| `.github/workflows/deploy.yml` | Siteyi kurup yayınlayan iş akışı (devlog yazılarını private arşivden alır) |
+| `_posts/` | Sitede görünen devlog yazıları (yalnızca son 7 gün) |
 | `devlog/index.html` | Devlog liste sayfası. Yazıları kendiliğinden listeler |
 | `_layouts/` | Devlog sayfalarının şablonları (üst çubuk, yazı düzeni) |
 | `_config.yml` | Jekyll ayarları |
@@ -26,33 +25,19 @@ kurmanız gerekmez.
 
 ## Devlog
 
-Devlog yazıları **bu repoda durmaz**. Bu repo public olduğu için yazılar
-private `ZeyondGames/zeyond-devlog` reposunda tutulur; nasıl yazı
-ekleneceği o reponun README'sinde.
+Tüm devlog yazıları ve günlük versiyon notları private
+`ZeyondGames/zeyond-devlog` reposunda durur; yazı biçimi o reponun
+README'sinde.
 
-Site her kurulduğunda (`main`'e her gönderimde, her saat başı ve elle)
-**Deploy site** iş akışı arşivden yalnızca **son 7 günün** yazılarını
-(bugün ve önceki 6 gün, İstanbul saati) alır, siteyi kurar ve yayınlar.
-Daha eski yazılar arşivde kalır; ne sitede ne bu repoda ne de geçmişinde
-bulunur.
+Bu repo public olduğu için buraya yalnızca **son 7 günün tanıtım
+yazıları** konur (`_posts/`). Teknik ayrıntı içeren versiyon notları
+buraya asla commit edilmez: public bir repoda commit edilen her şey
+geçmişte okunabilir kalır. 7 günü geçen yazı buradan silinir; arşivde
+kalır.
 
-Bu repoya asla `_posts/` klasörü ya da yazı dosyası commit etmeyin: public
-bir repoda commit edilen her şey geçmişte okunabilir kalır.
-
-Kurulumun çalışması için iki ayar gerekir (bir kez yapılır):
-
-- **Settings → Pages → Source:** GitHub Actions
-- **Settings → Secrets and variables → Actions:** `DEVLOG_DEPLOY_KEY`
-  secret'ı. Bu, `zeyond-devlog` reposuna **yalnızca okuma** yetkisiyle
-  eklenmiş deploy key'in gizli (private) anahtarıdır.
-
-Bir yazı yayınlanmadıysa **Actions** sekmesinde Deploy site çalışmasına
-bakın. Kırmızı çarpı varsa hata mesajı orada yazar (genellikle yazının üst
-bilgisindeki `---` bölümünde bir yazım hatası ya da eksik secret).
-
-GitHub, 60 gün boyunca hiç commit gelmeyen public repolarda saatlik
-zamanlamayı kendiliğinden durdurur. Öyle olursa Actions sekmesinden iş
-akışını yeniden etkinleştirin; yoksa eski yazılar listeden düşmez.
+Bir yazı yayınlanmadıysa **Actions** sekmesine bakın. Kırmızı çarpı varsa
+hata mesajı orada yazar (genellikle üstteki `---` bölümünde bir yazım
+hatası).
 
 ## Sık yapılacak değişiklikler
 
