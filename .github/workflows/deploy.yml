@@ -33,10 +33,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check that the archive key is set
+        env:
+          KEY: ${{ secrets.DEVLOG_DEPLOY_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::error::Secret DEVLOG_DEPLOY_KEY is missing (Settings > Secrets and variables > Actions > Repository secrets)."
+            exit 1
+          fi
+
       - name: Fetch the private devlog archive
         uses: actions/checkout@v4
         with:
           repository: ZeyondGames/zeyond-devlog
+          # Named explicitly: without a ref, checkout asks the API for the default
+          # branch with this repository's token, which cannot see a private repo.
+          ref: main
           ssh-key: ${{ secrets.DEVLOG_DEPLOY_KEY }}
           path: .devlog-archive
           persist-credentials: false
