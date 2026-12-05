@@ -10,3 +10,7 @@ desktop.ini
 .idea/
 *.swp
 *~
+
+# Devlog yazıları private ZeyondGames/zeyond-devlog reposunda durur; buraya commit etmeyin.
+_posts/
+.devlog-archive/

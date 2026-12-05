@@ -4,8 +4,9 @@ Zeyond Games'in kurumsal sitesi: **https://zeyondgames.com**
 
 Sade HTML, CSS ve biraz JavaScript ile yazılmış statik bir site. Dosyayı
 değiştirip `main` dalına gönderdiğinizde GitHub Pages siteyi bir iki dakika
-içinde kendiliğinden günceller. Devlog sayfalarını GitHub'ın yerleşik
-Jekyll'ı üretir; bilgisayarınıza bir şey kurmanız gerekmez.
+içinde kendiliğinden günceller (Actions sekmesindeki **Deploy site**
+iş akışı). Devlog sayfalarını Jekyll üretir; bilgisayarınıza bir şey
+kurmanız gerekmez.
 
 ## Dosyalar
 
@@ -17,48 +18,41 @@ Jekyll'ı üretir; bilgisayarınıza bir şey kurmanız gerekmez.
 | `404.html` | Olmayan bir adrese girilince açılan sayfa |
 | `img/` | Logo, ikonlar, paylaşım görseli (`og.jpg`), ekip fotoğrafları |
 | `CNAME` | Alan adı (`zeyondgames.com`). **Silmeyin**, yoksa domain bağlantısı kopar |
-| `_posts/` | Devlog yazıları. Her yazı bir `.md` dosyası |
+| `.github/workflows/deploy.yml` | Siteyi kurup yayınlayan iş akışı (devlog yazılarını private arşivden alır) |
 | `devlog/index.html` | Devlog liste sayfası. Yazıları kendiliğinden listeler |
 | `_layouts/` | Devlog sayfalarının şablonları (üst çubuk, yazı düzeni) |
 | `_config.yml` | Jekyll ayarları |
 | `img/devlog/` | Devlog yazılarındaki görseller |
 
-## Devlog yazısı eklemek
+## Devlog
 
-1. `_posts/` içinde yeni bir dosya açın. Adı **tarih-ile-baslar.md**
-   biçiminde olmalı, örneğin `2026-11-05-yeni-robot-sinifi.md`. Dosya adındaki
-   kısım adres olur: `zeyondgames.com/devlog/yeni-robot-sinifi/`. Türkçe
-   karakter ve boşluk kullanmayın.
-2. Dosyanın en üstüne bu bilgileri yazın:
+Devlog yazıları **bu repoda durmaz**. Bu repo public olduğu için yazılar
+private `ZeyondGames/zeyond-devlog` reposunda tutulur; nasıl yazı
+ekleneceği o reponun README'sinde.
 
-   ```
-   ---
-   baslik_tr: Yeni robot sınıfı
-   baslik_en: A new robot class
-   ozet_tr: Listede görünen bir iki cümlelik özet.
-   ozet_en: A one or two sentence summary for the list.
-   oyun: HEXAFIELD
-   kapak: /img/devlog/yeni-robot.jpg
-   ---
-   ```
+Site her kurulduğunda (`main`'e her gönderimde, her saat başı ve elle)
+**Deploy site** iş akışı arşivden yalnızca **son 7 günün** yazılarını
+(bugün ve önceki 6 gün, İstanbul saati) alır, siteyi kurar ve yayınlar.
+Daha eski yazılar arşivde kalır; ne sitede ne bu repoda ne de geçmişinde
+bulunur.
 
-   `oyun` ve `kapak` isteğe bağlı; istemezseniz satırı silin.
-3. Altına önce Türkçe metni, sonra `<!-- EN -->` satırını, sonra İngilizce
-   metni yazın. Bu satırı tam olarak böyle yazın; sitedeki dil düğmesi metni
-   bu satırdan ayırır.
-4. Görselleri `img/devlog/` içine koyun (genişlik en fazla 1400 piksel) ve
-   metinde şöyle kullanın: `![Robotun ekran görüntüsü](/img/devlog/yeni-robot.jpg)`
-5. Gönderin (commit + push). 1-2 dakika sonra yazı `/devlog/` sayfasında
-   en üstte görünür.
+Bu repoya asla `_posts/` klasörü ya da yazı dosyası commit etmeyin: public
+bir repoda commit edilen her şey geçmişte okunabilir kalır.
 
-Metin biçimleri: `## Ara başlık`, `**kalın**`, `- liste maddesi`,
-`[bağlantı](https://...)`. Örnek için `_posts/` içindeki ilk yazıya bakın.
+Kurulumun çalışması için iki ayar gerekir (bir kez yapılır):
 
-Tarihi bugünden ileri bir güne ayarlarsanız yazı o gün gelmeden yayınlanmaz.
+- **Settings → Pages → Source:** GitHub Actions
+- **Settings → Secrets and variables → Actions:** `DEVLOG_DEPLOY_KEY`
+  secret'ı. Bu, `zeyond-devlog` reposuna **yalnızca okuma** yetkisiyle
+  eklenmiş deploy key'in gizli (private) anahtarıdır.
 
-Bir yazı yayınlanmadıysa GitHub'da depo sayfasındaki **Actions** sekmesine
-bakın. Kırmızı çarpı varsa hata mesajı orada yazar (genellikle üstteki `---`
-bölümündeki bir yazım hatası).
+Bir yazı yayınlanmadıysa **Actions** sekmesinde Deploy site çalışmasına
+bakın. Kırmızı çarpı varsa hata mesajı orada yazar (genellikle yazının üst
+bilgisindeki `---` bölümünde bir yazım hatası ya da eksik secret).
+
+GitHub, 60 gün boyunca hiç commit gelmeyen public repolarda saatlik
+zamanlamayı kendiliğinden durdurur. Öyle olursa Actions sekmesinden iş
+akışını yeniden etkinleştirin; yoksa eski yazılar listeden düşmez.
 
 ## Sık yapılacak değişiklikler
 
@@ -89,8 +83,8 @@ kare ve yaklaşık 720×720 piksel olarak koyun.
 ## Bilgisayarda önizlemek
 
 `index.html` dosyasına çift tıklayıp tarayıcıda açmanız yeterli. Devlog
-sayfaları bilgisayarda bu şekilde açılmaz; onları GitHub'a gönderdikten
-sonra sitede görürsünüz.
+sayfaları bilgisayarda bu şekilde açılmaz; onları yayınlandıktan sonra
+sitede görürsünüz.
 
 ## Lisans
 
