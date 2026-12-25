@@ -17,7 +17,7 @@ Jekyll'ı üretir; bilgisayarınıza bir şey kurmanız gerekmez.
 | `404.html` | Olmayan bir adrese girilince açılan sayfa |
 | `img/` | Logo, ikonlar, paylaşım görseli (`og.jpg`), ekip fotoğrafları |
 | `CNAME` | Alan adı (`zeyondgames.com`). **Silmeyin**, yoksa domain bağlantısı kopar |
-| `_posts/` | Sitede görünen devlog yazıları (yalnızca son 7 gün) |
+| `_posts/` | Sitede görünen devlog yazıları |
 | `devlog/index.html` | Devlog liste sayfası. Yazıları kendiliğinden listeler |
 | `_layouts/` | Devlog sayfalarının şablonları (üst çubuk, yazı düzeni) |
 | `_config.yml` | Jekyll ayarları |
@@ -29,11 +29,11 @@ Tüm devlog yazıları ve günlük versiyon notları private
 `ZeyondGames/zeyond-devlog` reposunda durur; yazı biçimi o reponun
 README'sinde.
 
-Bu repo public olduğu için buraya yalnızca **son 7 günün tanıtım
-yazıları** konur (`_posts/`). Teknik ayrıntı içeren versiyon notları
-buraya asla commit edilmez: public bir repoda commit edilen her şey
-geçmişte okunabilir kalır. 7 günü geçen yazı buradan silinir; arşivde
-kalır.
+Bu repo public olduğu için buraya yalnızca **tanıtım yazıları** konur
+(`_posts/`). Yayınlanan yazılar sitede kalır; her yazının bir kopyası
+arşive de eklenir. Teknik ayrıntı içeren versiyon notları buraya asla
+commit edilmez: public bir repoda commit edilen her şey geçmişte
+okunabilir kalır.
 
 Bir yazı yayınlanmadıysa **Actions** sekmesine bakın. Kırmızı çarpı varsa
 hata mesajı orada yazar (genellikle üstteki `---` bölümünde bir yazım

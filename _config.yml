@@ -1,7 +1,7 @@
 # Jekyll ayarları. GitHub Pages siteyi yayınlamadan önce bu dosyayı okur.
 # Yalnızca devlog için kullanılıyor: _posts/ içindeki her .md dosyası
-# /devlog/yazi-adi/ adresinde bir sayfaya dönüşür. Yalnızca son 7 günün
-# tanıtım yazıları burada durur; tümü private zeyond-devlog arşivinde.
+# /devlog/yazi-adi/ adresinde bir sayfaya dönüşür. Burada yalnızca
+# tanıtım yazıları durur; versiyon notları private zeyond-devlog arşivinde.
 # index.html ve 404.html olduğu gibi yayınlanır.
 
 title: Zeyond Games
