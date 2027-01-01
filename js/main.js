@@ -120,9 +120,4 @@
     });
     hakkindaEsle();
   }
-
-  /*──────────  YIL  ──────────*/
-
-  var yil = document.getElementById("yil");
-  if (yil) yil.textContent = new Date().getFullYear();
 })();
