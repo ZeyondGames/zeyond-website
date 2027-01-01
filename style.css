@@ -280,6 +280,13 @@ p { max-width: 62ch; }
   color: var(--accent);
 }
 
+/* İki tür yan yana, arada nokta; telefonda alt alta ve noktasız */
+.slogan i { font-style: normal; }
+@media (max-width: 640px) {
+  .slogan i { display: none; }
+  .slogan b { display: block; }
+}
+
 .giris-metin { font-size: 1.08rem; color: var(--muted); max-width: 44ch; }
 .giris .eylemler { margin-top: .6rem; }
 .giris .durum { margin-top: 1.4rem; }

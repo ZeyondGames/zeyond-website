@@ -53,9 +53,9 @@ dilde yan yana yazılıdır; ikisini de güncelleyin:
 bulun. YouTube satırını kopyalayın, `href` ve `aria-label` değerlerini ve
 `<svg>` ikonunu yeni hesapla değiştirin.
 
-**Sitede ne yazmıyoruz:** Oyun hâlâ çok değişiyor. Kesin olanlar yalnızca
-kamera (izometrik) ve tür (shooter). RPG, souls-like, open world, roguelike
-gibi tür etiketleri, platform takvimleri ve oyun görselleri bilerek sitede
+**Sitede ne yazmıyoruz:** Hexafield'ın tanımı bilim kurgu, robotik shooter ve
+aksiyon RPG. Oyun izometrik değil, öyle yazmayın. Souls-like, open world,
+roguelike gibi başka tür etiketleri, platform takvimleri ve oyun görselleri bilerek sitede
 yok. Bunları eklemeden önce ekipçe karar verin.
 
 **Yeni ekip üyesi eklemek:** "Kişi kartları" yorumunun altındaki bir

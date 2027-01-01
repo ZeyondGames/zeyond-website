@@ -16,11 +16,11 @@
   var basliklar = {
     tr: {
       title: "Hexafield · Zeyond Games",
-      description: "Zeyond Games, Harun Kalli ve Nil Neal’in kurduğu bağımsız bir oyun stüdyosu. Hexafield adında izometrik bir shooter geliştiriyoruz."
+      description: "Zeyond Games, Harun Kalli ve Nil Neal’in kurduğu bağımsız bir oyun stüdyosu. Hexafield adında bilim kurgu temalı, robotik bir shooter ve aksiyon RPG geliştiriyoruz."
     },
     en: {
       title: "Hexafield · Zeyond Games",
-      description: "Zeyond Games is an independent game studio co-founded by Harun Kalli and Nil Neal. We're making Hexafield, an isometric shooter."
+      description: "Zeyond Games is an independent game studio co-founded by Harun Kalli and Nil Neal. We're making Hexafield, a sci-fi robotic shooter and action RPG."
     }
   };
 
