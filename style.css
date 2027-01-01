@@ -226,7 +226,7 @@ p { max-width: 62ch; }
 .cubuk.acik .menu-dugme span::before { transform: rotate(45deg); }
 .cubuk.acik .menu-dugme span::after { transform: rotate(-45deg); }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .menu-dugme { display: block; }
   .baglar {
     position: absolute;
@@ -302,6 +302,12 @@ p { max-width: 62ch; }
 .kisi-etiket { display: grid; gap: .2rem; }
 .kisi-ad { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
 .kisi-rol { font-family: var(--mono); font-size: .68rem; letter-spacing: .14em; color: var(--muted); }
+
+/* Hakkımızda penceresindeki özgeçmişler */
+.ozgecmis { display: grid; gap: 1.4rem; }
+.ozgecmis li { display: grid; gap: .35rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.ozgecmis h4 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+
 .kisi-baglar { display: flex; gap: 1rem; margin-top: .4rem; }
 .kisi-baglar a {
   font-family: var(--mono);
@@ -364,7 +370,7 @@ p { max-width: 62ch; }
 .alt a:hover { color: var(--accent); }
 
 
-/*═══════════════════  KAPALI TEST PENCERESİ  ═══════════════════*/
+/*═══════════════════  PENCERELER (KAPALI TEST, HAKKIMIZDA)  ═══════════════════*/
 
 .pencere {
   margin: auto;

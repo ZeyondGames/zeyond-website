@@ -1,5 +1,5 @@
 /*  Zeyond Games · sayfa davranışları
-    Dil (TR / EN), mobil menü, aktif bölüm, kapalı test penceresi. Sayfa bu dosya olmadan da okunur;
+    Dil (TR / EN), mobil menü, aktif bölüm, kapalı test ve hakkımızda pencereleri. Sayfa bu dosya olmadan da okunur;
     yalnızca bu küçük etkileşimler eksik kalır. */
 
 (function () {
@@ -16,11 +16,11 @@
   var basliklar = {
     tr: {
       title: "Hexafield · Zeyond Games",
-      description: "Zeyond Games küçük, bağımsız bir oyun stüdyosu. Hexafield adında izometrik bir shooter geliştiriyoruz."
+      description: "Zeyond Games, Harun Kalli ve Nil Neal’in kurduğu bağımsız bir oyun stüdyosu. Hexafield adında izometrik bir shooter geliştiriyoruz."
     },
     en: {
       title: "Hexafield · Zeyond Games",
-      description: "Zeyond Games is a small independent studio. We're making Hexafield, an isometric shooter."
+      description: "Zeyond Games is an independent game studio co-founded by Harun Kalli and Nil Neal. We're making Hexafield, an isometric shooter."
     }
   };
 
@@ -102,6 +102,24 @@
       if (e.target === pencere || e.target.hasAttribute("data-kapat")) pencere.close();
     });
   });
+
+  /*──────────  HAKKIMIZDA PENCERESİ  ──────────*/
+  /* Adres #hakkinda olunca açılır; böylece devlog sayfalarındaki menüden de
+     (/#hakkinda) çalışır. Kapanınca adres temizlenir ki yeniden açılabilsin. */
+
+  var hakkinda = document.getElementById("hakkinda");
+  if (hakkinda && typeof hakkinda.showModal === "function") {
+    var hakkindaEsle = function () {
+      var istenen = location.hash === "#hakkinda";
+      if (istenen && !hakkinda.open) hakkinda.showModal();
+      if (!istenen && hakkinda.open) hakkinda.close();
+    };
+    window.addEventListener("hashchange", hakkindaEsle);
+    hakkinda.addEventListener("close", function () {
+      if (location.hash === "#hakkinda") history.replaceState(null, "", location.pathname + location.search);
+    });
+    hakkindaEsle();
+  }
 
   /*──────────  YIL  ──────────*/
 

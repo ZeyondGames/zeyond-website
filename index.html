@@ -28,7 +28,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hexafield · Zeyond Games</title>
-  <meta name="description" content="Zeyond Games is a small independent studio. We're making Hexafield, an isometric shooter.">
+  <meta name="description" content="Zeyond Games is an independent game studio co-founded by Harun Kalli and Nil Neal. We're making Hexafield, an isometric shooter.">
   <meta name="theme-color" content="#05070a">
   <link rel="canonical" href="https://zeyondgames.com/">
 
@@ -36,13 +36,61 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zeyond Games">
   <meta property="og:title" content="Hexafield · Zeyond Games">
-  <meta property="og:description" content="An isometric shooter in development at Zeyond Games.">
+  <meta property="og:description" content="An isometric shooter in development at Zeyond Games, co-founded by Harun Kalli and Nil Neal.">
   <meta property="og:url" content="https://zeyondgames.com/">
   <meta property="og:image" content="https://zeyondgames.com/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Arama motorlarına stüdyoyu ve kurucuları tanıtan etiket (schema.org).
+       Sayfada görünmez. Unvanlar bilerek yalnızca "Co-founder": buraya
+       uzmanlık ya da özgeçmiş yazmayın. Ekip büyürse numberOfEmployees'i
+       ve stüdyo metnini birlikte güncelleyin. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://zeyondgames.com/#studio",
+        "name": "Zeyond Games",
+        "url": "https://zeyondgames.com/",
+        "logo": "https://zeyondgames.com/img/logo.png",
+        "email": "info@zeyondgames.com",
+        "description": "Independent game studio co-founded by Harun Kalli and Nil Neal.",
+        "numberOfEmployees": { "@type": "QuantitativeValue", "value": 2 },
+        "founder": [
+          { "@id": "https://zeyondgames.com/#harun-kalli" },
+          { "@id": "https://zeyondgames.com/#nil-neal" }
+        ],
+        "sameAs": [
+          "https://www.youtube.com/@ZeyondGames",
+          "https://www.instagram.com/zeyondgames"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://zeyondgames.com/#harun-kalli",
+        "name": "Harun Kalli",
+        "jobTitle": "Co-founder",
+        "description": "Co-founder of Zeyond Games",
+        "image": "https://zeyondgames.com/img/ekip/harun-kalli.jpg",
+        "worksFor": { "@id": "https://zeyondgames.com/#studio" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://zeyondgames.com/#nil-neal",
+        "name": "Nil Neal",
+        "jobTitle": "Co-founder",
+        "description": "Co-founder of Zeyond Games",
+        "image": "https://zeyondgames.com/img/ekip/nil-neal.jpg",
+        "worksFor": { "@id": "https://zeyondgames.com/#studio" }
+      }
+    ]
+  }
+  </script>
 
   <!-- Başlıklar Chakra Petch, küçük etiketler JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -78,6 +126,7 @@
       <a href="#giris">HEXAFIELD</a>
       <a href="/devlog/">DEVLOG</a>
       <a href="#hakkimizda"><span lang="tr">Stüdyo</span><span lang="en">Studio</span></a>
+      <a href="#hakkinda"><span lang="tr">Hakkımızda</span><span lang="en">About</span></a>
       <a href="#iletisim"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
     </nav>
 
@@ -121,32 +170,26 @@
           <h2>ZEYOND GAMES</h2>
         </header>
 
-        <p class="giris-paragraf" lang="tr">Oyun geliştirme ile oyun sanatını bir araya getiren küçük, bağımsız bir stüdyo. Oyunlarımızı Unity ile yapıyoruz.</p>
-        <p class="giris-paragraf" lang="en">A small, independent studio where game development and game art meet. We make our games in Unity.</p>
+        <p class="giris-paragraf" lang="tr">Harun Kalli ve Nil Neal’in kurduğu iki kişilik, bağımsız bir oyun stüdyosu. Oyunlarımızı Unity ile yapıyoruz.</p>
+        <p class="giris-paragraf" lang="en">A two-person, independent game studio co-founded by Harun Kalli and Nil Neal. We make our games in Unity.</p>
 
         <!-- Kişi kartları. --odak: fotoğrafın dikeyde kadraja alınacak yeri
-             (0% üst, 100% alt). Yeni kişi için bir <li>'yi kopyalayın. -->
+             (0% üst, 100% alt). Yeni kişi için bir <li>'yi kopyalayın.
+             Kartta yalnızca ad ve unvan durur; özgeçmiş ve bağlantılar
+             aşağıdaki Hakkımızda penceresinde. -->
         <ul class="ekip">
           <li class="kisi">
             <img src="img/ekip/harun-kalli.jpg" width="720" height="720" loading="lazy" alt="Harun Kalli" style="--odak: 30%">
             <div class="kisi-etiket">
               <span class="kisi-ad">Harun Kalli</span>
-              <span class="kisi-rol">GAME DEVELOPMENT / DESIGN</span>
-              <span class="kisi-baglar">
-                <a href="https://www.linkedin.com/in/harun-kalli" target="_blank" rel="noopener">LINKEDIN</a>
-                <a href="https://www.artstation.com/harunkll" target="_blank" rel="noopener">ARTSTATION</a>
-              </span>
+              <span class="kisi-rol"><span lang="tr">KURUCU ORTAK</span><span lang="en">CO-FOUNDER</span></span>
             </div>
           </li>
           <li class="kisi">
             <img src="img/ekip/nil-neal.jpg" width="720" height="720" loading="lazy" alt="Nil Neal" style="--odak: 30%">
             <div class="kisi-etiket">
               <span class="kisi-ad">Nil Neal</span>
-              <span class="kisi-rol">GAME ART / DESIGN</span>
-              <span class="kisi-baglar">
-                <a href="https://www.linkedin.com/in/nilneal" target="_blank" rel="noopener">LINKEDIN</a>
-                <a href="https://www.artstation.com/nilneal" target="_blank" rel="noopener">ARTSTATION</a>
-              </span>
+              <span class="kisi-rol"><span lang="tr">KURUCU ORTAK</span><span lang="en">CO-FOUNDER</span></span>
             </div>
           </li>
         </ul>
@@ -201,6 +244,40 @@
       <a class="eylem ikincil" href="https://play.google.com/apps/testing/com.zeyondgames.cargobot" target="_blank" rel="noopener">GOOGLE PLAY</a>
     </div>
     <p class="pencere-eposta">info@zeyondgames.com</p>
+  </dialog>
+
+  <!--═══════════════  HAKKIMIZDA PENCERESİ  ═══════════════-->
+  <!-- Menüdeki "Hakkımızda" açar (adres: /#hakkinda, js/main.js).
+       Özgeçmişler yalnızca burada durur. data-nosnippet, Google'a bu
+       kutudaki metni arama sonuçlarında göstermemesini söyler; silmeyin. -->
+  <dialog class="pencere" id="hakkinda" aria-labelledby="hakkindaBaslik">
+    <button class="pencere-kapat" type="button" data-kapat data-label-tr="Kapat" data-label-en="Close"></button>
+    <p class="num"><span lang="tr">Hakkımızda</span><span lang="en">About us</span></p>
+    <h3 id="hakkindaBaslik"><span lang="tr">Kurucular</span><span lang="en">The founders</span></h3>
+    <div data-nosnippet>
+      <ul class="ozgecmis">
+        <li>
+          <h4>Harun Kalli</h4>
+          <p class="kisi-rol"><span lang="tr">KURUCU ORTAK</span><span lang="en">CO-FOUNDER</span></p>
+          <p lang="tr">Mimarlık ve 3D modelleme deneyiminden geliyor.</p>
+          <p lang="en">Comes from a background in architecture and 3D modeling.</p>
+          <span class="kisi-baglar">
+            <a href="https://www.linkedin.com/in/harun-kalli" target="_blank" rel="noopener">LINKEDIN</a>
+            <a href="https://www.artstation.com/harunkll" target="_blank" rel="noopener">ARTSTATION</a>
+          </span>
+        </li>
+        <li>
+          <h4>Nil Neal</h4>
+          <p class="kisi-rol"><span lang="tr">KURUCU ORTAK</span><span lang="en">CO-FOUNDER</span></p>
+          <p lang="tr">Oyun tasarımı, hareketli grafik ve grafik tasarım deneyiminden geliyor. Daha önce Rotatelab’de oyun tasarımcısıydı.</p>
+          <p lang="en">Comes from a background in game design, motion design and graphic design. Previously a game designer at Rotatelab.</p>
+          <span class="kisi-baglar">
+            <a href="https://www.linkedin.com/in/nilneal" target="_blank" rel="noopener">LINKEDIN</a>
+            <a href="https://www.artstation.com/nilneal" target="_blank" rel="noopener">ARTSTATION</a>
+          </span>
+        </li>
+      </ul>
+    </div>
   </dialog>
 
 </body>

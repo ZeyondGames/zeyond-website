@@ -13,7 +13,7 @@ Jekyll'ı üretir; bilgisayarınıza bir şey kurmanız gerekmez.
 |---|---|
 | `index.html` | Sayfanın tüm içeriği: Hexafield girişi, stüdyo, iletişim |
 | `style.css` | Renkler, yazı tipleri ve tüm görünüm. Renkler en üstte `:root` içinde |
-| `js/main.js` | Dil düğmesi, mobil menü, kapalı test penceresi |
+| `js/main.js` | Dil düğmesi, mobil menü, kapalı test ve hakkımızda pencereleri |
 | `404.html` | Olmayan bir adrese girilince açılan sayfa |
 | `img/` | Logo, ikonlar, paylaşım görseli (`og.jpg`), ekip fotoğrafları |
 | `CNAME` | Alan adı (`zeyondgames.com`). **Silmeyin**, yoksa domain bağlantısı kopar |
@@ -60,7 +60,15 @@ yok. Bunları eklemeden önce ekipçe karar verin.
 
 **Yeni ekip üyesi eklemek:** "Kişi kartları" yorumunun altındaki bir
 `<li class="kisi ...">` bloğunu kopyalayın. Fotoğrafı `img/ekip/` içine
-kare ve yaklaşık 720×720 piksel olarak koyun.
+kare ve yaklaşık 720×720 piksel olarak koyun. Aynı kişiyi `<head>` içindeki
+arama motoru etiketine (`application/ld+json`) de ekleyin; kişi sayısını
+orada ve stüdyo metninde güncelleyin.
+
+**Kurucular nasıl yazılır:** Kartlarda ve arama motoru etiketinde unvan
+yalnızca "Co-founder / Kurucu ortak". Özgeçmişler ve LinkedIn / ArtStation
+bağlantıları yalnızca menüdeki Hakkımızda penceresinde (`id="hakkinda"`)
+durur. Oradaki `data-nosnippet`, metnin Google sonuçlarında görünmesini
+engeller; silmeyin.
 
 **Görsel eklerken:** Büyük fotoğrafları siteye koymadan önce küçültün
 (genişlik 1400 pikseli geçmesin). Büyük dosyalar siteyi yavaşlatır.
