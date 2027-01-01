@@ -287,8 +287,6 @@ p { max-width: 62ch; }
 
 /*═══════════════════  STÜDYO  ═══════════════════*/
 
-.giris-paragraf { font-size: 1.15rem; color: var(--muted); margin-bottom: 2.6rem; }
-
 .ekip { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1.5rem; }
 
 .kisi { display: grid; gap: .9rem; }

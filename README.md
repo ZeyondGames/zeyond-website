@@ -62,7 +62,7 @@ yok. Bunları eklemeden önce ekipçe karar verin.
 `<li class="kisi ...">` bloğunu kopyalayın. Fotoğrafı `img/ekip/` içine
 kare ve yaklaşık 720×720 piksel olarak koyun. Aynı kişiyi `<head>` içindeki
 arama motoru etiketine (`application/ld+json`) de ekleyin; kişi sayısını
-orada ve stüdyo metninde güncelleyin.
+da orada güncelleyin.
 
 **Kurucular nasıl yazılır:** Kartlarda ve arama motoru etiketinde unvan
 yalnızca "Co-founder / Kurucu ortak". Özgeçmişler ve LinkedIn / ArtStation
